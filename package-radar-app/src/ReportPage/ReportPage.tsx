@@ -200,7 +200,7 @@ function ReportPage(){
                                                     <SubScoreChart category={"Activity"} score={reportFetchResponse.api_response?.data?.["activity"]}/>
                                                     <SubScoreChart category={"Maintenence"} score={reportFetchResponse.api_response?.data?.["maintenance"]}/>
                                                     <SubScoreChart category={"Adoption"} score={reportFetchResponse.api_response?.data?.["adoption"]}/>
-                                                    <SubScoreChart category={"Risk"} score={reportFetchResponse.api_response?.data?.["risk"]}/>
+                                                    <SubScoreChart category={"Security"} score={reportFetchResponse.api_response?.data?.["risk"]}/>
                                                 </div>
                                                 <MaintenanceQuickLook response={reportFetchResponse.api_response}/>
                                             </div>
