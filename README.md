@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="./documentation/Platypulse_logo.svg" alt="Platypulse Logo" width="150" />
+</p>
+
 # Platypulse
 
 🚀 <a href="https://platypulse-frontend.onrender.com/home" target="_blank" rel="noopener">Live Demo</a>
