@@ -42,6 +42,8 @@
     flex-direction: column;
     background-color: #3d5a80;
     max-height: fit-content;
+    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 .center-header{
@@ -53,4 +55,30 @@
 .home-page-hero-section{
     padding: 20px;
     max-width: 700px;
+}
+
+/* Keep the search bar (and its dropdown) above the splash graphic's floating particles */
+.home-page-hero-section .search-container{
+    position: relative;
+    z-index: 2;
+}
+
+@media(max-width: 700px){
+    .center-header{
+        flex-direction: column;
+        width: 100%;
+    }
+    .home-page-hero-section{
+        width: 100%;
+    }
+    .title{
+        font-size: 1.9rem;
+    }
+    .package-search-bar{
+        width: 100%;
+        max-width: none;
+    }
+    .splash-container{
+        width: 70%;
+    }
 }

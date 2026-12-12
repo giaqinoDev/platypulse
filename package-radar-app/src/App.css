@@ -1,8 +1,15 @@
+html{
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 body{
     margin: 0px;
+    width: 100%;
     background-color: #f5faff; /*#d5e5fb; #d0e1f9*/
     height: 100dvh;
     overflow-x: hidden;
+    overflow-x: clip;
 }
 
 *, *::before, *::after {
