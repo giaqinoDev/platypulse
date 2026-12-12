@@ -58,7 +58,13 @@
     .menu-header-search-bar .ecosystem-dropdown-container{
         padding: 9px;
     }
+    .nav-button{
+        display: flex;
+        align-items: center;
+        padding: 4px;
+        margin: 0px 0px 0px 8px;
+    }
     .nav-button-icon{
-        width: 24px;
+        width: 34px;
     }
 }
