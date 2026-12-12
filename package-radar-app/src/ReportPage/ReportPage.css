@@ -7,6 +7,7 @@
     display: flex;
     flex-direction: column;
     width: 100%;
+    min-width: 0;
 }
 
 body{
@@ -188,5 +189,44 @@ body{
 
     #overview-sub-header{
         font-size: smaller;
+    }
+}
+
+@media(max-width: 600px){
+    .report-content{
+        width: 92%;
+    }
+
+    .report-overview-header{
+        flex-direction: column;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .health-score-container{
+        margin-left: 0;
+        align-self: center;
+    }
+
+    #overview-header-title{
+        overflow-wrap: anywhere;
+    }
+
+    #generate-new-report-container{
+        flex-wrap: wrap;
+        padding: 10px 15px;
+    }
+
+    #generate-report-button{
+        margin-left: 0;
+    }
+
+    #sub-scores{
+        margin: 10px 0px;
+        padding: 20px;
+    }
+
+    .quick-look-widget{
+        margin: 10px 0px;
     }
 }
