@@ -4,7 +4,7 @@
 
 # Platypulse
 
-🚀 <a href="https://platypulse-frontend.onrender.com/home" target="_blank" rel="noopener">Live Demo</a>
+🚀 <a href="https://platypulse.io/home" target="_blank" rel="noopener">Live Demo</a>
 
 **Platypulse** is an open-source package health analysis platform that evaluates the overall health of public npm packages. It aggregates data from multiple sources, including the npm Registry, GitHub, and Libraries.io, to generate a unified health report for each package.
 
