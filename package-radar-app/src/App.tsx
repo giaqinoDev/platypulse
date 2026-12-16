@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router'
+import { Navigate, Route, Routes } from 'react-router'
 import './App.css'
 import Home from './HomePage/Home'
 import ReportPage from './ReportPage/ReportPage'
@@ -12,7 +12,7 @@ function App() {
       <Route path="/package/:ecosystem/:scope/:packageName/id/:reportId" element={<ReportPage/>}/>
       <Route path="/package/:ecosystem/:packageName/id/:reportId" element={<ReportPage/>}/>
 
-      <Route path="*" element={<Home/>}/>
+      <Route path="*" element={<Navigate to="/home" replace />}/>
     </Routes>
   )
 }
